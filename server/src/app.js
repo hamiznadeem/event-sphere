@@ -4,6 +4,7 @@ import helmet from "helmet";
 import morgan from "morgan";
 import { rateLimit } from "express-rate-limit";
 import cookieParser from "cookie-parser";
+import adminSetupRoutes from "./routes/adminSetupRoutes.js";
 import { allowExhibitorImage } from "./controllers/exhibitorDirectoryController.js";
 import { allowExpoBanner } from "./controllers/expoBannerController.js";
 import { allowFloorImage } from "./controllers/floorPlanController.js";
@@ -74,6 +75,7 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 
 app.use("/api", healthRoutes);
+app.use("/api/setup/admin", adminSetupRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/users", userRoutes);
 app.use("/api/expos", expoRoutes);
