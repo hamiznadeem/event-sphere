@@ -1,0 +1,46 @@
+{
+  "name": "eventsphere-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon --watch src src/server.js",
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.js\" \"scripts/**/*.js\" eslint.config.js package.json",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "seed:demo": "node scripts/seedPresentation.js",
+    "demo": "node scripts/seedPresentation.js --serve"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1",
+    "morgan": "^1.12.1",
+    "multer": "^2.5.0",
+    "node-cron": "4.6.0",
+    "nodemailer": "^10.6.1",
+    "socket.io": "4.8.4"
+  },
+  "devDependencies": {
+    "eslint": "^10.15.0",
+    "nodemon": "3.1.11",
+    "prettier": "^3.10.1"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "engine.io-client": {
+      "ws": "8.23.1"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>EventSphere</title>
+  <style>
+    svg { fill: #101012 }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #f8f9fb }
+    }
+  </style>
+  <path transform="translate(6 0) skewX(-9) scale(.93 1)"
+    d="M31 5H28a27 27 0 0 0 0 54h6l-5-11h-1c-7 0-13-4.6-15.2-11H46a5.5 5.5 0 0 1 0 11H34l5 11h7a16.5 16.5 0 0 0 0-33a5 5 0 0 1 0-10h12l5-11H46a16 16 0 0 0-15.2 21H13.2C15.5 20 21 16 26 16Z"/>
+</svg>

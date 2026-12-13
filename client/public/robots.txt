@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /admin
+Disallow: /attendee
+Disallow: /exhibitor
+Disallow: /account
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /forbidden
+Disallow: /api/
+Disallow: /__demo/
+
+Sitemap: http://localhost:5173/sitemap.xml
